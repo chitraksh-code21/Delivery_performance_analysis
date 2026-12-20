@@ -1,4 +1,4 @@
-# Courier Delivery Performance & MIS Dashboard
+# Delivery_performance_analysis
 
 An end-to-end data analytics project that takes messy courier shipment data through **Excel → Python (Pandas) → SQL → Power BI** to measure delivery performance against SLA, find weak branches and lanes, and explain delays and returns (RTO).
 
