@@ -67,20 +67,6 @@ KPIs were reconciled across Excel, Python and SQL (8,000 shipments, 82.13% on-ti
 ![Page 3](powerbi/dashboard_page3.png)
 -->
 
-## Project structure
-```
-courier-delivery-mis-project/
-├── data/
-│   ├── raw/           shipments_raw.csv / .xlsx (messy input), branch_master.csv
-│   └── cleaned/       courier_excel_analysis.xlsx, courier_shipments_clean.csv,
-│                      powerbi_delivery_data.csv, sql_load/ (branches, service_levels, shipments)
-├── scripts/           01 generate data | 02 build Excel | 03 Python clean + EDA | 04 build DB | 05 run SQL
-├── sql/               01_schema.sql, 02_views.sql, 03_business_queries.sql
-├── database/          courier_mis.db (SQLite)
-├── outputs/           python_eda/ (tables), charts/ (PNG), sql_results/ (query outputs)
-├── powerbi/           measures.dax, theme.json, dashboard .pbix, screenshots
-└── docs/              business problem + data dictionary, project documentation
-```
 
 ## How to reproduce
 ```bash
