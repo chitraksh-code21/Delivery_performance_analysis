@@ -1,6 +1,6 @@
-# Project Documentation: Courier Delivery Performance & MIS Dashboard
+# Project Documentation: Delivery Performance Analysis
 
-**Author:** Abhishek Kumar | **Role in project:** end to end (data preparation, analysis, SQL, dashboard, documentation)
+**Author:** Chitraksh Gupta | **Role in project:** end to end (data preparation, analysis, SQL, dashboard, documentation)
 **Period covered by data:** 1 Jan 2024 - 31 Dec 2025 | **Currency:** INR
 
 ## 1. Objective
